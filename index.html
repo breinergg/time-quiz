@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Quiz</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header__brand">
+                <span class="header__icon" aria-hidden="true">🕐</span>
+                <h1>Time Quiz</h1>
+            </div>
+        </header>
+
+        <main class="main">
+            <section id="welcome-container" class="welcome">
+                <div class="welcome__card">
+                    <span class="welcome__icon" aria-hidden="true">🕐</span>
+                    <h2 class="welcome__title">Time Quiz</h2>
+                    <p class="welcome__desc">20 preguntas para practicar la hora en inglés: formato informal y formal.</p>
+                    <button id="start-btn" class="btn btn--primary btn--large">Empezar</button>
+                </div>
+            </section>
+
+            <section id="quiz-container" class="quiz" aria-live="polite" hidden>
+                <div class="quiz__meta">
+                    <span id="section-label" class="quiz__section"></span>
+                    <span id="progress-label" class="quiz__progress"></span>
+                </div>
+
+                <div class="quiz__progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0">
+                    <div id="progress-fill" class="quiz__progress-fill"></div>
+                </div>
+
+                <div id="question-area" class="quiz__question"></div>
+
+                <div id="feedback" class="feedback" hidden></div>
+
+                <button id="next-btn" class="btn btn--primary" hidden>Siguiente pregunta</button>
+            </section>
+
+            <section id="results-container" class="results" hidden>
+                <div class="results__card">
+                    <span class="results__emoji" aria-hidden="true">🎉</span>
+                    <h2 class="results__title">¡Cuestionario completado!</h2>
+                    <p id="score-text" class="results__score"></p>
+                    <p id="score-message" class="results__message"></p>
+                    <button id="restart-btn" class="btn btn--primary btn--large">Repetir cuestionario</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Desarrollado por Breiner Gonzalez Machado</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
