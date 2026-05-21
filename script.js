@@ -163,7 +163,10 @@ function renderInputQuestion(question) {
                     id="time-input"
                     placeholder="HH:MM"
                     autocomplete="off"
-                    inputmode="numeric"
+                    autocapitalize="off"
+                    autocorrect="off"
+                    spellcheck="false"
+                    inputmode="text"
                     aria-label="Escribe la hora en formato HH:MM"
                 />
                 <button type="submit" class="btn btn--primary" id="submit-answer-btn">Ver respuesta</button>
